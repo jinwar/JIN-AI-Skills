@@ -1,0 +1,20 @@
+---
+name: my-skill
+description: Describe the outcome and the requests that should trigger this skill.
+---
+
+# My skill
+
+## Inputs and access
+
+List required inputs, tools and permissions. Explain how to handle missing inputs.
+
+## Workflow
+
+1. Identify the target and confirm the requested scope.
+2. Describe the steps, including when to stop or skip an action.
+3. Verify the result and handle partial completion.
+
+## Output
+
+Specify what to return and which remaining decisions to flag.

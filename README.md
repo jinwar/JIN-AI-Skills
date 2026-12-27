@@ -1,0 +1,34 @@
+# JIN AI Skills
+
+A collection of [Agent Skills](https://agentskills.io/specification) by [jinwar](https://github.com/jinwar). Each folder under [skills/](skills/) contains one independently installable workflow.
+
+## Catalog
+
+| Skill | When to use it | Requirements |
+| --- | --- | --- |
+| [notion-suggestion](skills/notion-suggestion/SKILL.md) | Revise a Notion page in suggestion mode, including requested figure changes. | A Notion connector with page access and native suggested edits. Figure changes also need media retrieval, comment attachments and replacement support. |
+
+## Install
+
+With Node.js and the [Skills CLI](https://github.com/vercel-labs/skills), list available skills or install one into your project for Codex.
+
+```sh
+npx skills add jinwar/JIN-AI-Skills --list
+npx skills add jinwar/JIN-AI-Skills --skill notion-suggestion --agent codex
+```
+
+For another supported agent, omit `--agent codex` and select it interactively. To install manually, copy the entire skill folder into your agent's skills directory. Connect Notion separately and confirm your agent exposes `create_suggested_edit`.
+
+## Try it on a test page
+
+> Use notion-suggestion on [page URL]. Suggest replacing “The pilot starts soon” with “The pilot starts in June”. Leave the change pending and keep all figures unchanged.
+
+Check that the original sentence remains in the accepted text and one suggestion awaits review.
+
+**Figure replacements change the page immediately.** When asked to replace a figure, the skill first saves the full original in a Notion comment and verifies the attachment. If that fails, the figure stays in place. Caption edits remain suggestions where supported.
+
+See the [manual checks](tests/notion-suggestion.md) for more examples.
+
+## Development
+
+[Add a skill](CONTRIBUTING.md) · [Template](templates/SKILL.md.template) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
