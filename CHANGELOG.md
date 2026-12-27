@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added research-workflow for reproducible Python analyses and Markdown reports with optional local Git and GitHub sync.
 - Added jin-skill-creator to draft skills, document them and check them before publication.
 - Added notion-suggestion for pending text edits and recoverable figure replacements in Notion.
 - Added a skill template, contributor guide, manual scenarios and automated repository checks.

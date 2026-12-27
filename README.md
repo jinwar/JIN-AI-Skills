@@ -26,6 +26,7 @@ For `notion-suggestion`, connect Notion separately and confirm your agent expose
 | --- | --- | --- |
 | [jin-skill-creator](skills/jin-skill-creator/SKILL.md) | Turn a workflow into a JIN skill with tests, catalog entry and changelog. | Repository access and Python 3.11+ for local checks. Node.js for CLI discovery. |
 | [notion-suggestion](skills/notion-suggestion/SKILL.md) | Revise a Notion page in suggestion mode, including requested figure changes. | A Notion connector with page access and native suggested edits. Figure changes also need media retrieval, comment attachments and replacement support. |
+| [research-workflow](skills/research-workflow/SKILL.md) | Run or revise scientific analyses with numbered figures and reproducible Markdown reports. | Project files, input data and Python for calculations. Local Git and GitHub sync are optional. |
 
 ## Other installation methods
 
