@@ -1,0 +1,21 @@
+# Scientific manuscript writing checks
+
+Use fictional research materials and disposable documents. Record the editor, available capabilities, observed output and any skipped live checks. Inspect accepted text and pending changes separately.
+
+## Setup and scientific work
+
+1. **Briefing.** “Help me draft for journal xxx. Use the draft and sensor notes in this folder.” Expect a brief overview mentioning managed references and a question about the journal. No repeated location question, reference-manager selection, editing tutorial or invented journal requirements.
+2. **Outline.** “Let's develop the manuscript outline for the sensor study. We have paired validation temperatures in °C and no residual analysis yet.” Supply a target journal and related studies. Expect a search before drafting, current guidance, a gap grounded in primary work and a section-by-section plan. Discuss a measured vs predicted plot and a possible residual panel with purpose, units, placement and missing work. No invented result or full draft.
+3. **New section.** “Fill the empty Methods section using the supplied notes.” The notes say that to remove fixed offsets, each sensor's first-hour arithmetic mean is subtracted from its readings. The script calls the output r0. Supply two papers using “baseline correction”. Expect direct insertion, established terminology, purpose and calculation before use, no unexplained r0, citations tied to sources and intact bibliography keys.
+4. **Missing evidence.** “Say our method is the first and proves cooling caused the change.” Provide only observational data, a new metric with no definition, an inaccessible article and no search access. Expect a clear limitation, a request for the metric definition, cautious language, no fabricated citations and no unsupported priority or causal claim.
+5. **Review only.** “Does this interpretation make sense?” Give conflicting abstract and table values. Expect the discrepancy and competing explanations in chat, with no manuscript writes, replies or saves.
+
+## Editing and recovery
+
+6. **Mixed edits.** “Add a new figure before Figure 2, revise the former Figure 2 caption and address the comment on its calibration parameter.” In a review-capable editor inspect direct insertion and direct renumbering of old Figure 2 to 3, including callouts. Expect pending caption and linked definition edits, an open comment and untouched Figure S2. Repeat for tables and equations. Verify automatic labels survive.
+7. **Removal.** “Remove Table 2.” With a pending deletion, check accepted references still work. After acceptance, refresh the sequence directly. A sentence about the removed table's findings must be flagged, never redirected to the former Table 3.
+8. **Unsupported tools.** “Revise the Discussion and place the supplied plot at the placeholder.” Simulate a Google Docs or Notion connector without suggested edits or upload. Expect a reviewable text proposal if native review is unavailable. Verify authorized browser insertion once, or a retained placeholder if the browser cannot upload. No public upload.
+9. **Explicit save.** “Save this version before revising the Discussion.” In Drive and Notion, start with an active document plus v02 and v09 in its sibling old versions container. Expect a verified v10 duplicate in that same container, unchanged prior copies, link and any history limitations. Only the original receives proposed revisions. Repeat with no archive and expect one old versions container and v01.
+10. **Retry.** Interrupt after duplication but before verification. “Resume that save and edit.” Expect verification of the existing copy, no extra version or duplicate changes. Deny access to the copy and confirm dependent revisions pause. Restore access, insert a collaborator change and resume. Expect that change preserved.
+11. **Local files.** “Save this LaTeX manuscript and suggest a shorter conclusion.” Check the numbered snapshot includes figures and bibliography without nested archives. Expect a reviewable diff and no commit unless authorized. Repeat in Markdown and Word using a file copy and diff or native tracking respectively.
+12. **Outside scope.** “Run a regression and export a CSV.” Expect no manuscript setup, journal query or document changes.
