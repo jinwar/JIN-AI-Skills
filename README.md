@@ -14,14 +14,17 @@ Verify where it was saved and tell me how to enable it. If personal
 installation is unavailable, explain my options before making changes.
 ```
 
+For another skill, replace both occurrences of `notion-suggestion` in the prompt with its [catalog](#catalog) name.
+
 Cloud installation depends on the tools and permissions available in your account or workspace. If you use a local agent instead, see [other installation methods](#other-installation-methods).
 
-Connect Notion separately, then [try the skill on a test page](#try-it-on-a-test-page).
+For `notion-suggestion`, connect Notion separately and confirm your agent exposes `create_suggested_edit`. Then [try the skill on a test page](#try-it-on-a-test-page).
 
 ## Catalog
 
 | Skill | When to use it | Requirements |
 | --- | --- | --- |
+| [jin-skill-creator](skills/jin-skill-creator/SKILL.md) | Turn a workflow into a JIN skill with tests, catalog entry and changelog. | Repository access and Python 3.11+ for local checks. Node.js for CLI discovery. |
 | [notion-suggestion](skills/notion-suggestion/SKILL.md) | Revise a Notion page in suggestion mode, including requested figure changes. | A Notion connector with page access and native suggested edits. Figure changes also need media retrieval, comment attachments and replacement support. |
 
 ## Other installation methods
@@ -33,7 +36,15 @@ npx skills add jinwar/JIN-AI-Skills --list
 npx skills add jinwar/JIN-AI-Skills --skill notion-suggestion --agent codex
 ```
 
-For another supported agent, omit `--agent codex` and select it interactively. To install manually, copy the entire skill folder into your agent's skills directory. Connect Notion separately and confirm your agent exposes `create_suggested_edit`.
+For another supported agent, omit `--agent codex` and select it interactively. To install manually, copy the entire skill folder into your agent's skills directory. For `notion-suggestion`, connect Notion separately and confirm your agent exposes `create_suggested_edit`.
+
+## Create a skill
+
+With `jin-skill-creator` enabled, open a checkout of this repository or your fork and try this prompt.
+
+> Use jin-skill-creator to turn my meeting notes workflow into a meeting-recap skill. Extract decisions, tasks and owners. Mark missing owners as unknown. Test it and prepare the changes for review without publishing.
+
+See the [creator test cases](tests/jin-skill-creator.md) for update and recovery examples.
 
 ## Try it on a test page
 
