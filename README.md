@@ -2,13 +2,29 @@
 
 A collection of [Agent Skills](https://agentskills.io/specification) by [jinwar](https://github.com/jinwar). Each folder under [skills/](skills/) contains one independently installable workflow.
 
+## Quick Install with AI
+
+**Start here for ChatGPT.** Sign in to the account you use across computers and paste this prompt into a new chat.
+
+```text
+Please review and install the notion-suggestion skill from
+https://github.com/jinwar/JIN-AI-Skills/tree/main/skills/notion-suggestion
+for my personal ChatGPT account so I can use it across computers.
+Verify where it was saved and tell me how to enable it. If personal
+installation is unavailable, explain my options before making changes.
+```
+
+Cloud installation depends on the tools and permissions available in your account or workspace. If you use a local agent instead, see [other installation methods](#other-installation-methods).
+
+Connect Notion separately, then [try the skill on a test page](#try-it-on-a-test-page).
+
 ## Catalog
 
 | Skill | When to use it | Requirements |
 | --- | --- | --- |
 | [notion-suggestion](skills/notion-suggestion/SKILL.md) | Revise a Notion page in suggestion mode, including requested figure changes. | A Notion connector with page access and native suggested edits. Figure changes also need media retrieval, comment attachments and replacement support. |
 
-## Install
+## Other installation methods
 
 With Node.js and the [Skills CLI](https://github.com/vercel-labs/skills), list available skills or install one into your project for Codex.
 
