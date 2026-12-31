@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Updated lecture-note-writing to 1.1.0. Mathematical derivations default to collapsed toggles. Added teaching examples, guidance on definitions and linked figures, and a student-perspective review.
 - Added lecture-note-writing for undergraduate chapters with a figure plan, worked examples, optional derivations, exercises and scientific review.
 - Added scientific-manuscript-writing for collaborative journal manuscripts, figure planning, citation management, reviewable revisions and numbered snapshots.
 - Added research-workflow for reproducible Python analyses and Markdown reports with optional local Git and GitHub sync.

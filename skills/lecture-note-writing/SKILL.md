@@ -1,6 +1,6 @@
 ---
 name: lecture-note-writing
-description: Plan, draft, revise or review self-contained undergraduate lecture notes and textbook chapters in geophysics, quantitative science and engineering. Use for turning teaching materials into formal explanatory prose, planning and developing figures, integrating existing demonstrations, and writing embedded and chapter review exercises. Adapt the level to the course. Skip standalone requests for a slide deck, app, graded assignment, publication sync or journal article.
+description: Plan, draft, revise or review self-contained undergraduate lecture notes and textbook chapters in geophysics, quantitative science and engineering. Use for turning teaching materials into formal explanatory prose, planning and developing figures, integrating existing demonstrations, and writing embedded and chapter review exercises. Keep governing equations visible and put mathematical derivations in optional toggles by default. Adapt the level to the course. Skip standalone requests for a slide deck, app, graded assignment, publication sync or journal article.
 ---
 
 # Lecture note writing
@@ -19,7 +19,7 @@ Write a chapter students can learn from independently. The instructor is the aud
 Give a concise outline that includes:
 
 1. **Learning objectives.** Specify what students should be able to explain, calculate and interpret. Identify any prerequisite that needs a short review.
-2. **Teaching sequence.** State the central problem, what each section contributes and why the next section follows. Identify core equations, useful derivations, examples and any optional depth.
+2. **Teaching sequence.** State the central problem, what each section contributes and why the next section follows. Identify the governing equations students will use, examples that show their consequences and derivations to place in optional toggles.
 3. **Figure plan.** For each proposed figure, identify placement, the observation students should make, and how to obtain or create it. Distinguish field data, published material, conceptual diagrams and simulations.
 4. **Exploration and practice.** Identify opportunities for interactive demonstrations and explain their teaching purpose. Sketch how embedded and end-of-chapter exercises will test the objectives.
 
@@ -27,20 +27,27 @@ Raise consequential decisions with a recommendation and the teaching tradeoff. E
 
 ## 3. Write the chapter
 
-**Voice.** Use traditional textbook prose, formal, objective and accessible. Prefer concrete subjects, active verbs, connected paragraphs and descriptive headings. Use direct address and rhetorical questions sparingly. Avoid lecture scripts, filler, defensive caveats and repetitive summaries. Keep week numbers, lecture numbers, time estimates, instructor commentary and references to slide order out of the chapter. Define terms at first use and emphasize key terms selectively.
+**Voice.** Write as a professor explaining a subject to undergraduates. Keep the prose precise, friendly and professional. Prefer familiar physical descriptions when they carry the same meaning as specialist terms. Use conditional reasoning to explain cause and effect. Reserve commands for activities and use direct address and rhetorical questions sparingly. Avoid lecture scripts, filler, defensive caveats and repetitive summaries. Keep week numbers, lecture numbers, time estimates, instructor commentary and references to slide order out of the chapter. Emphasize key terms selectively. Consult the [before-and-after examples](references/writing-examples.md) when drafting or revising definitions, transitions, figures and derivations.
 
-**Physical reasoning.** Begin with an observation, phenomenon or practical problem when useful. Build intuition before introducing formalism. Connect sections through a physical consequence, a limitation or an observation the preceding model leaves unexplained. Explain what a figure or example contributes even when the slides and app are unavailable.
+**Opening.** Start with the physical problem, why it matters and what students can observe or measure. For a new method, briefly identify what it does and how to recognize a representative result. Use only the background needed to understand the question. Introduce an app where students can use it to explore a specific concept. Keep app inventories out of the introduction.
+
+**Teaching sequence.** A useful order is physical motivation, definition, physical explanation, governing equation, interpretation or limiting case, numerical or visual example, then optional derivation. Adapt the order to the topic. Name the general class and the feature its members share before distinguishing subtypes. Define each new quantity in physical terms before giving its symbol, measurement convention or calculation. State the reference direction, level or origin when it affects interpretation.
+
+**Transitions.** Connect each new idea to the preceding explanation. State what the current model predicts, identify an observation it leaves unexplained and introduce the mechanism needed to explain it. When moving from one representation to another, identify what they describe in common. Explain figures and examples so the argument remains clear without the slides or an app.
 
 **Measurement and inference.** For observational topics, distinguish the physical quantity, what the instrument records, subsequent processing and the interpretation. Explain which assumptions connect those steps. Use concrete examples of sensitivity, resolution and ambiguity. For computational topics, distinguish the physical model, numerical approximation and computed result. Explain how to check the result and recognize consequential error.
 
-**Mathematics.** Keep core equations in the main text. Motivate each relationship, define symbols and units, state assumptions where they matter, and interpret a trend, scale or limiting case. Include short derivations when they explain the physics. Place lengthy proofs and advanced extensions in a clearly titled, optional toggle or equivalent subsection. Keep the main argument complete when that material is closed.
+**Mathematics in the main text.** Introduce the physical relationship before writing its equation. Keep the governing equation, symbols, units, essential assumptions, physical interpretation and simple worked calculations visible. Show how a change in one quantity affects another or explain a limiting case. A numerical substitution applies a result and belongs in the main text.
 
-**Examples.** Revisit a central example when it connects several concepts. Supplement it with independent numerical examples, conceptual comparisons and documented real cases where they help. Show the calculation, units and physical significance. Label synthetic data clearly. Verify specialized claims and real data against reliable sources, preferably original publications, textbooks and authoritative datasets. Cite sources near the material they support.
+**Mathematical derivations go in optional, collapsed toggles by default, even when short.** Place the toggle after the result and its physical meaning. Give it a descriptive question as a title. Inside, state the starting principle, show the steps including any calculus or intermediate algebra, and connect the result back to the main text. Group proofs, advanced extensions and secondary qualifications there when useful. Use a native Notion toggle, or a supported collapsible section such as HTML `<details>` with `<summary>` in Markdown. If the destination cannot collapse content, use a clearly marked optional subsection after the explanation. Follow an explicit request for an inline derivation. Never hide a condition needed to apply the equation correctly.
+
+**Examples.** Revisit a central example when it connects several concepts. Supplement it with independent numerical examples, conceptual comparisons and documented real cases where they help. Give unfamiliar quantities a physical scale with a representative value or range, units and relevant conditions. Use a compact table when comparing materials or regimes. Show the calculation and explain its significance. Label synthetic data clearly. Distinguish illustrative model inputs from observed ranges. Verify specialized claims and real data against reliable sources, preferably original publications, textbooks and authoritative datasets. Cite sources near the material they support.
 
 ## 4. Develop figures and learning activities
 
-- During drafting, obtain or create the planned figures and add others where the explanation needs them. Use accurate plotted data, equations or geometry for quantitative visuals. Use field images and published figures with appropriate permissions and attribution. If an asset cannot be obtained or verified, identify the missing item and offer a reproducible alternative. Do not present a placeholder as a finished figure.
+- Anticipate where students would have to imagine geometry, motion or deformation. Provide a diagram at first use when it clarifies the explanation. Include the reference frame, direction arrows or undeformed state needed to read it. During drafting, obtain or create the planned figures and add others where the explanation needs them. Use accurate plotted data, equations or geometry for quantitative visuals. Use field images and published figures with appropriate permissions and attribution. If an asset cannot be obtained or verified, identify the missing item and offer a reproducible alternative. Do not present a placeholder as a finished figure.
 - Number figures in reading order, using lettered panels when helpful. Refer to each figure in the prose and explain how to read it. Put the caption and source link below the figure. Identify original work and its inputs or model, linking to available sources without inventing links. Keep private editing links out of public material.
+- When plots, diagrams or app views represent the same quantity, point or event, use consistent colors, markers, symbols and labels. Align shared axes where practical. Explain the correspondence in words so it survives grayscale printing. Flag any mismatch with an existing app outside the requested editing scope.
 - **Demonstrations.** For a new demo, describe only the teaching opportunity and purpose. Leave specifications and implementation outside this workflow. For an existing app, check its actual controls and defaults, link to the relevant view and include a short **Try it** activity. Ask for a prediction, a controlled change, an observation and a physical explanation. Provide enough context for readers without app access.
 - **Exercises.** Include brief embedded checks near the relevant concepts and an end-of-chapter set integrating calculation, interpretation and reasoning. Include the necessary data, figures and units. Encourage students to identify assumptions and alternative explanations. Keep formal homework, laboratory instructions and grading separate.
 
@@ -49,7 +56,16 @@ Raise consequential decisions with a recommendation and the teaching tradeoff. E
 Conduct a separate review pass before handing over a full draft. For targeted edits, check the affected material and its dependencies.
 
 - Independently recompute numerical examples and solve exercises to check feasibility. Verify dimensions, signs, coordinate conventions, approximations and plausible magnitudes.
-- Trace each objective to its explanation and practice. Check prerequisites, transitions and consistency with neighboring chapters. Read the main text without optional material or external media.
+- Trace each objective to its explanation and practice. Check prerequisites and consistency with neighboring chapters.
+- Read each section as a first-time student, with all toggles closed and no external media. Check that the answer to each question below is yes. Revise any gaps before delivery.
+  1. Has each concept been introduced before use, including its broader category?
+  2. Is it clear why each paragraph follows the last?
+  3. Do students know what problem an equation solves before seeing it?
+  4. Can they picture the geometry or motion, with a figure wherever needed?
+  5. Can they judge a realistic magnitude and identify its units?
+  6. Can they follow the argument and solve core exercises with all derivations closed?
+  7. Does the explanation sound like a professor teaching students in accessible language?
+- After a revision, trace each changed object, term, number or assumption through the opening question, later prose, captions, figures, app settings and exercises. Remove references left over from the old example. Preserve unrelated instructor edits.
 - Inspect every figure at reading size for labels, units, scales, legends, legibility and scientific accuracy. Match figure numbers, captions, cross-references and source links to their actual targets. Check for mismatches among app settings, figures, worked values and exercises whenever one changes.
 - Correct issues within scope. Distinguish verified results from any checks that remain blocked. Keep the review report separate from student prose.
 
@@ -59,9 +75,7 @@ Return the requested outline, chapter or focused revision with a short instructo
 
 ## Style example
 
-Avoid vague prose such as “Travel time is an important parameter that depends on many factors.”
-
-Prefer a measurable relationship with a limitation:
+A short worked example can establish a measurable relationship and its limitation.
 
 > A reflection arrives 40 ms after the source pulse. In a uniform layer with wave speed 600 m/s, the wave travels 24 m during that interval. At zero offset the path to a horizontal reflector and back consists of two equal vertical segments. The reflector is therefore 12 m deep. The same travel time would imply a depth of 16 m at 800 m/s. Travel time alone cannot determine both depth and speed.
 
