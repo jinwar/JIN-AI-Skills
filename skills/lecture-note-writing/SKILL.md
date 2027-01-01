@@ -1,6 +1,6 @@
 ---
 name: lecture-note-writing
-description: Plan, draft, revise or review self-contained undergraduate lecture notes and textbook chapters in geophysics, quantitative science and engineering. Use for turning teaching materials into formal explanatory prose, planning and developing figures, integrating existing demonstrations, and writing embedded and chapter review exercises. Keep governing equations visible and put mathematical derivations in optional toggles by default. Adapt the level to the course. Skip standalone requests for a slide deck, app, graded assignment, publication sync or journal article.
+description: Plan, draft, revise or review self-contained undergraduate lecture notes and textbook chapters in geophysics, quantitative science and engineering. Use for turning teaching materials into formal explanatory prose, planning and developing figures, integrating existing demonstrations, and writing embedded and chapter review exercises. Introduce each new topic and explain how it follows from the last. Keep governing equations visible and put mathematical derivations in optional toggles by default. Adapt the level to the course. Skip standalone requests for a slide deck, app, graded assignment, publication sync or journal article.
 ---
 
 # Lecture note writing
@@ -19,7 +19,7 @@ Write a chapter students can learn from independently. The instructor is the aud
 Give a concise outline that includes:
 
 1. **Learning objectives.** Specify what students should be able to explain, calculate and interpret. Identify any prerequisite that needs a short review.
-2. **Teaching sequence.** State the central problem, what each section contributes and why the next section follows. Identify the governing equations students will use, examples that show their consequences and derivations to place in optional toggles.
+2. **Teaching sequence.** State the central problem, what each section contributes and why the next section follows. For each major topic, sketch what students already know, the question that now arises and the idea that will answer it. If a connection is missing, supply the prerequisite or reconsider the order. Identify the governing equations students will use, examples that show their consequences and derivations to place in optional toggles.
 3. **Figure plan.** For each proposed figure, identify placement, the observation students should make, and how to obtain or create it. Distinguish field data, published material, conceptual diagrams and simulations.
 4. **Exploration and practice.** Identify opportunities for interactive demonstrations and explain their teaching purpose. Sketch how embedded and end-of-chapter exercises will test the objectives.
 
@@ -27,13 +27,23 @@ Raise consequential decisions with a recommendation and the teaching tradeoff. E
 
 ## 3. Write the chapter
 
-**Voice.** Write as a professor explaining a subject to undergraduates. Keep the prose precise, friendly and professional. Prefer familiar physical descriptions when they carry the same meaning as specialist terms. Use conditional reasoning to explain cause and effect. Reserve commands for activities and use direct address and rhetorical questions sparingly. Avoid lecture scripts, filler, defensive caveats and repetitive summaries. Keep week numbers, lecture numbers, time estimates, instructor commentary and references to slide order out of the chapter. Emphasize key terms selectively. Consult the [before-and-after examples](references/writing-examples.md) when drafting or revising definitions, transitions, figures and derivations.
+**Voice.** Write as a professor explaining a subject to undergraduates. Keep the prose precise, friendly and professional. Prefer familiar physical descriptions when they carry the same meaning as specialist terms. Use conditional reasoning to explain cause and effect. Reserve commands for activities and use direct address and rhetorical questions sparingly. Avoid lecture scripts, filler, defensive caveats and repetitive summaries. Keep week numbers, lecture numbers, time estimates, instructor commentary and references to slide order out of the chapter. Emphasize key terms selectively. Consult the [before-and-after examples](references/writing-examples.md) when drafting or revising openings, transitions, definitions, figures and derivations.
 
-**Opening.** Start with the physical problem, why it matters and what students can observe or measure. For a new method, briefly identify what it does and how to recognize a representative result. Use only the background needed to understand the question. Introduce an app where students can use it to explore a specific concept. Keep app inventories out of the introduction.
+**Chapter opening.** Start with the physical problem, why it matters and what students can observe or measure. For a new method, briefly identify what it does and how to recognize a representative result. Use only the background needed to understand the question. Introduce an app where students can use it to explore a specific concept. Keep app inventories out of the introduction.
 
-**Teaching sequence.** A useful order is physical motivation, definition, physical explanation, governing equation, interpretation or limiting case, numerical or visual example, then optional derivation. Adapt the order to the topic. Name the general class and the feature its members share before distinguishing subtypes. Define each new quantity in physical terms before giving its symbol, measurement convention or calculation. State the reference direction, level or origin when it affects interpretation.
+**Section and subsection openings.** Even when drafting directly from an approved outline, write a short introductory paragraph under every major teaching heading, including a parent heading followed by several subheadings. Give each subsection introducing a new idea its own lead-in. Start from a familiar observation or result, name the new concept in plain language and explain what it helps students understand or measure. One or two sentences can do this for a narrow topic. Keep an existing opening that already does this work. Place the explanation before the first subtype, instrument, formula, figure, table or activity.
 
-**Transitions.** Connect each new idea to the preceding explanation. State what the current model predicts, identify an observation it leaves unexplained and introduce the mechanism needed to explain it. When moving from one representation to another, identify what they describe in common. Explain figures and examples so the argument remains clear without the slides or an app.
+**From the general idea to its parts.** Before presenting several examples, methods or principles, explain their common purpose and the distinction that organizes them. For example, before comparing seismic sources, explain what generates the waves and why control over timing matters. For two complementary principles, identify the shared problem and what each predicts. Then develop each in turn. Place comparison tables after the concepts they summarize.
+
+**Teaching sequence.** A useful order is physical motivation, definition, physical explanation, governing equation, interpretation or limiting case, numerical or visual example, then optional derivation. Adapt the order to the topic. Define each new quantity in physical terms before giving its symbol, measurement convention or calculation. State the reference direction, level or origin when it affects interpretation.
+
+**Transitions between ideas.** At each change of topic, including within a section, carry a specific observation, quantity or question forward. Explain why the next idea helps. Put the connection at the end of the previous paragraph or in the new opening. One passage can serve both purposes. Choose the relationship that fits.
+
+- When a prediction falls short, describe the observation it leaves unexplained and introduce a mechanism that could account for it.
+- When two ideas complement each other, keep the same physical example and show what the second perspective adds. Avoid inventing a failure of the first idea.
+- When moving from a physical process to a measurement, identify what reaches the instrument and what it records. When changing representations, trace the same feature in both and explain what becomes easier to see.
+
+Omit announcements such as “Now that we have covered X, let us turn to Y.” After a figure, activity or optional derivation, resume from the finding students need. The connection must remain visible even if they skip that material.
 
 **Measurement and inference.** For observational topics, distinguish the physical quantity, what the instrument records, subsequent processing and the interpretation. Explain which assumptions connect those steps. Use concrete examples of sensitivity, resolution and ambiguity. For computational topics, distinguish the physical model, numerical approximation and computed result. Explain how to check the result and recognize consequential error.
 
@@ -57,6 +67,8 @@ Conduct a separate review pass before handing over a full draft. For targeted ed
 
 - Independently recompute numerical examples and solve exercises to check feasibility. Verify dimensions, signs, coordinate conventions, approximations and plausible magnitudes.
 - Trace each objective to its explanation and practice. Check prerequisites and consistency with neighboring chapters.
+- **Check openings separately.** Read just the teaching headings and the first paragraph under each. Look for consecutive headings without prose, an unexplained list, a first example presented as the definition, or a jump straight into a technique. Can a student say what the topic is and why it matters before meeting its details? Supply the missing explanation wherever the answer is unclear.
+- **Check transitions separately.** Hide the headings. Read the last sentence of one topic and the opening of the next. Name the specific connection. Repeat at shifts inside long sections and after figures, activities and toggles. If only the heading explains the change, or the linking sentence could fit any two topics, rewrite it. Check both sides of focused edits, preserving good instructor prose and flagging any gaps outside scope. In review-only work, show the gap and propose the connecting words.
 - Read each section as a first-time student, with all toggles closed and no external media. Check that the answer to each question below is yes. Revise any gaps before delivery.
   1. Has each concept been introduced before use, including its broader category?
   2. Is it clear why each paragraph follows the last?

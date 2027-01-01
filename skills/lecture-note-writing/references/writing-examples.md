@@ -10,6 +10,36 @@ These examples use illustrative models. Adapt them to the course and its notatio
 
 Introduce the wavefield viewer when students can compare a trace with the motion that produced it. If an earlier draft included a steel plate, check that later questions still refer to the source in the revised example.
 
+## Give the parent section a purpose
+
+**Before** — The heading “Collecting seismic data” leads straight to “Sources” and then “A sledgehammer strikes a plate.”
+
+**After** — Under “Collecting seismic data” the reader first encounters the field problem.
+
+> A buried channel crosses a field beside a busy road. We want to trace its base from the surface. Whether we can recognize a reflection from the channel depends on the waves we send into the ground, the motion our instruments record and where we place them.
+
+Under “Sources” the reader learns why control over timing matters.
+
+> A seismic source is a natural event or a human activity that generates waves in the ground. To estimate the depth of the channel from a reflection, we need to know how long the wave traveled. A crew can time its own hammer blow precisely. Passing trucks also shake the ground, but the crew has much less control over when and where those vibrations begin.
+
+The hammer can now be described in detail. The parent paragraph and the subsection have different jobs, so neither repeats the other.
+
+## Carry the observation into the next topic
+
+**Before** — The source releases energy into the ground. A geophone has a mass suspended by a spring.
+
+**After** — A hammer blow sends waves through the field. When the reflection returns to the surface, it moves the ground beneath our feet. A seismic receiver converts that small motion into a signal we can record. One common receiver on land is a geophone. Its case moves with the ground while a suspended mass initially lags behind.
+
+The change of topic is clear even with the heading “Receivers” removed. The first sentence after a table of source energies could pick up the same hammer blow.
+
+## Introduce complementary principles together
+
+**Before** — Each point on a wavefront acts as a source. Fermat’s principle concerns travel time.
+
+**After** — A wave crosses a boundary at an oblique angle and bends as it enters a faster layer. We can describe the change in direction in two ways. Huygens’ principle lets us construct the next wavefront as parts of the wave enter the faster layer at different times. Fermat’s principle lets us find the ray between a particular source and receiver by comparing the travel times of nearby paths.
+
+Develop each principle after this shared introduction. A student can now explain why the two belong together.
+
 ## Introduce a family before its members
 
 **Before** — Rayleigh waves have elliptical particle motion. Love waves have transverse particle motion.
@@ -29,6 +59,14 @@ Use “the direction in which the instrument measures motion” when students ha
 **Before** — Amplitude decreases with distance. Intrinsic attenuation also reduces amplitude.
 
 **After** — For a spherical wave in a uniform, lossless medium, doubling the distance from the source halves the amplitude. The pulse retains its shape. A distant receiver may also record a broader pulse with less high-frequency energy relative to low-frequency energy. Geometrical spreading alone cannot account for that change in shape. One explanation is preferential absorption of higher frequencies.
+
+## Move from a graph to a calculation
+
+**Before** — The graph shows position versus time. The forward difference is given by a formula.
+
+**After** — On a position graph, the slope of the tangent gives the cart’s velocity at a particular instant. A camera gives us a position only once per frame. We can estimate the initial velocity from the slope of the line joining the first two points. This is a forward difference approximation.
+
+A short opening can carry the previous result into a new topic without a recap. The equation can now give the slope a precise form.
 
 ## Keep applications visible and derivations optional
 
