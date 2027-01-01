@@ -6,9 +6,29 @@ These examples use illustrative models. Adapt them to the course and its notatio
 
 **Before** — Two interactive models introduce the wavefield and the boundary conditions.
 
-**After** — A hammer strikes the ground. A geophone 36 m away records a faint first arrival followed by a much stronger vibration. How can one impact produce several arrivals at the same receiver?
+**After** — A hammer strikes the ground. A nearby geophone records a faint first arrival followed by a much stronger vibration. How can one impact produce several arrivals at the same receiver?
 
 Introduce the wavefield viewer when students can compare a trace with the motion that produced it. If an earlier draft included a steel plate, check that later questions still refer to the source in the revised example.
+
+## Use a number where the student needs it
+
+**Before** — When the wave reaches a receiver 36 m from the hammer, the soil beneath the instrument moves.
+
+**After** — A seismic receiver converts ground motion, deformation or a pressure change into a signal we can record. Two receivers at the same location can produce different traces because they measure different quantities.
+
+The offset has no bearing on what a receiver measures. Bring it back when identifying a particular trace or calculating a travel time.
+
+**Worked example** — The direct wave covers the 36 m from source to receiver at 600 m/s. The travel time is 36/600 s, or 60 ms. A second arrival predicted only a few milliseconds earlier may overlap the direct pulse.
+
+## Choose precision to match the question
+
+**Before** — A weight drop releases 981 J.
+
+**For a comparison** — A small weight drop can deliver roughly a kilojoule of energy at impact. Only a fraction travels into the ground as seismic waves.
+
+**For a calculation** — A 100 kg mass falls 1 m. Its loss of gravitational potential energy is about 100 × 9.8 × 1 = 980 J. Doubling the drop height doubles the available energy.
+
+Use a range such as “hundreds of joules to a few kilojoules” only when the source data support the range. An isolated measurement cannot establish it. Retain significant differences in worked comparisons, even if rounding would make a table shorter.
 
 ## Give the parent section a purpose
 

@@ -1,6 +1,6 @@
 ---
 name: lecture-note-writing
-description: Plan, draft, revise or review self-contained undergraduate lecture notes and textbook chapters in geophysics, quantitative science and engineering. Use for turning teaching materials into formal explanatory prose, planning and developing figures, integrating existing demonstrations, and writing embedded and chapter review exercises. Introduce each new topic and explain how it follows from the last. Keep governing equations visible and put mathematical derivations in optional toggles by default. Adapt the level to the course. Skip standalone requests for a slide deck, app, graded assignment, publication sync or journal article.
+description: Plan, draft, revise or review self-contained undergraduate lecture notes and textbook chapters in geophysics, quantitative science and engineering. Use for turning teaching materials into formal explanatory prose, planning and developing figures, integrating existing demonstrations, and writing embedded and chapter review exercises. Introduce each new topic and explain how it follows from the last. Use numbers where they serve a teaching purpose. Keep governing equations visible and put mathematical derivations in optional toggles by default. Adapt the level to the course. Skip standalone requests for a slide deck, app, graded assignment, publication sync or journal article.
 ---
 
 # Lecture note writing
@@ -31,7 +31,7 @@ Raise consequential decisions with a recommendation and the teaching tradeoff. E
 
 **Chapter opening.** Start with the physical problem, why it matters and what students can observe or measure. For a new method, briefly identify what it does and how to recognize a representative result. Use only the background needed to understand the question. Introduce an app where students can use it to explore a specific concept. Keep app inventories out of the introduction.
 
-**Section and subsection openings.** Even when drafting directly from an approved outline, write a short introductory paragraph under every major teaching heading, including a parent heading followed by several subheadings. Give each subsection introducing a new idea its own lead-in. Start from a familiar observation or result, name the new concept in plain language and explain what it helps students understand or measure. One or two sentences can do this for a narrow topic. Keep an existing opening that already does this work. Place the explanation before the first subtype, instrument, formula, figure, table or activity.
+**Section and subsection openings.** Even when drafting directly from an approved outline, write a short introductory paragraph under every major teaching heading, including a parent heading followed by several subheadings. Give each subsection introducing a new idea its own lead-in. Start from a familiar observation or result, name the new concept in plain language and explain what it helps students understand or measure. One or two sentences can do this for a narrow topic. Keep an existing opening that already does this work. Place the explanation before the first subtype, instrument, formula, figure, table or activity. Keep introductions and transitions qualitative by default. Make the concept understandable to someone entering here, without relying on a particular experiment or a parameter from an earlier section.
 
 **From the general idea to its parts.** Before presenting several examples, methods or principles, explain their common purpose and the distinction that organizes them. For example, before comparing seismic sources, explain what generates the waves and why control over timing matters. For two complementary principles, identify the shared problem and what each predicts. Then develop each in turn. Place comparison tables after the concepts they summarize.
 
@@ -40,7 +40,7 @@ Raise consequential decisions with a recommendation and the teaching tradeoff. E
 **Transitions between ideas.** At each change of topic, including within a section, carry a specific observation, quantity or question forward. Explain why the next idea helps. Put the connection at the end of the previous paragraph or in the new opening. One passage can serve both purposes. Choose the relationship that fits.
 
 - When a prediction falls short, describe the observation it leaves unexplained and introduce a mechanism that could account for it.
-- When two ideas complement each other, keep the same physical example and show what the second perspective adds. Avoid inventing a failure of the first idea.
+- When two ideas complement each other, show what the second perspective adds. Avoid inventing a failure of the first idea.
 - When moving from a physical process to a measurement, identify what reaches the instrument and what it records. When changing representations, trace the same feature in both and explain what becomes easier to see.
 
 Omit announcements such as “Now that we have covered X, let us turn to Y.” After a figure, activity or optional derivation, resume from the finding students need. The connection must remain visible even if they skip that material.
@@ -51,7 +51,14 @@ Omit announcements such as “Now that we have covered X, let us turn to Y.” A
 
 **Mathematical derivations go in optional, collapsed toggles by default, even when short.** Place the toggle after the result and its physical meaning. Give it a descriptive question as a title. Inside, state the starting principle, show the steps including any calculus or intermediate algebra, and connect the result back to the main text. Group proofs, advanced extensions and secondary qualifications there when useful. Use a native Notion toggle, or a supported collapsible section such as HTML `<details>` with `<summary>` in Markdown. If the destination cannot collapse content, use a clearly marked optional subsection after the explanation. Follow an explicit request for an inline derivation. Never hide a condition needed to apply the equation correctly.
 
-**Examples.** Revisit a central example when it connects several concepts. Supplement it with independent numerical examples, conceptual comparisons and documented real cases where they help. Give unfamiliar quantities a physical scale with a representative value or range, units and relevant conditions. Use a compact table when comparing materials or regimes. Show the calculation and explain its significance. Label synthetic data clearly. Distinguish illustrative model inputs from observed ranges. Verify specialized claims and real data against reliable sources, preferably original publications, textbooks and authoritative datasets. Cite sources near the material they support.
+**Examples.** Reuse a case only when the connection helps explain the new idea. Carry the observation forward and leave behind incidental settings. A different example or a simple physical description may work better. Distinguish synthetic inputs from field observations. Verify specialized claims and real data using reliable sources, preferably original publications, textbooks and authoritative datasets. Cite sources near the material they support.
+
+**Choosing numerical detail.** First explain the physical relationship in words. Include a value only when it builds intuition about scale, supports a comparison or calculation, helps interpret a figure or reproduce an activity, or supplies data for an exercise. Introduce it where students use it.
+
+- In an opening, keep a number only if the question itself depends on it. Describing what the instrument detects rarely requires its model, location or settings.
+- In a conceptual explanation, describe the direction of change and its cause. For a sense of scale, prefer a rounded value, order of magnitude or supported range with units and relevant conditions. Never infer a typical range from a single case.
+- In a worked example, state the assumptions, show the calculation and explain what the result means. Keep enough precision to distinguish the effects being compared. Round at the end.
+- In figures and activities, retain the settings required to locate a trace or reproduce the observation. In exercises, give the inputs needed to solve the problem. Avoid repeating those values throughout the prose.
 
 ## 4. Develop figures and learning activities
 
@@ -65,6 +72,7 @@ Omit announcements such as “Now that we have covered X, let us turn to Y.” A
 
 Conduct a separate review pass before handing over a full draft. For targeted edits, check the affected material and its dependencies.
 
+- **Review unnecessary detail.** Read every number and case-specific detail in context. What can students now understand, compare, calculate or find? If removing it changes nothing, cut it. If it matters later, move it there. Could students mistake an example for a general property? Label the conditions. Would a rough scale do the job better? Round or use a supported range. Reread openings for the general concept and confirm that examples still work after trimming.
 - Independently recompute numerical examples and solve exercises to check feasibility. Verify dimensions, signs, coordinate conventions, approximations and plausible magnitudes.
 - Trace each objective to its explanation and practice. Check prerequisites and consistency with neighboring chapters.
 - **Check openings separately.** Read just the teaching headings and the first paragraph under each. Look for consecutive headings without prose, an unexplained list, a first example presented as the definition, or a jump straight into a technique. Can a student say what the topic is and why it matters before meeting its details? Supply the missing explanation wherever the answer is unclear.
@@ -74,7 +82,7 @@ Conduct a separate review pass before handing over a full draft. For targeted ed
   2. Is it clear why each paragraph follows the last?
   3. Do students know what problem an equation solves before seeing it?
   4. Can they picture the geometry or motion, with a figure wherever needed?
-  5. Can they judge a realistic magnitude and identify its units?
+  5. Where scale matters, can they judge a realistic magnitude and identify its units?
   6. Can they follow the argument and solve core exercises with all derivations closed?
   7. Does the explanation sound like a professor teaching students in accessible language?
 - After a revision, trace each changed object, term, number or assumption through the opening question, later prose, captions, figures, app settings and exercises. Remove references left over from the old example. Preserve unrelated instructor edits.
