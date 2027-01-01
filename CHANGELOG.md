@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Updated lecture-note-writing to 1.4.0. Number sections hierarchically, check section references and apply numbering directly in Notion while keeping tracked prose revisions separate.
+
 - Updated lecture-note-writing to 1.3.0. Keep introductions conceptual, choose numerical precision for the learning goal, and check for unnecessary details. Revised examples and added regression cases.
 
 - Updated lecture-note-writing to 1.2.0. Added guidance on section introductions and transitions within and between topics, separate checks for both, teaching examples and regression cases.
